@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Ali",
+        "age": 15,
+        "phone": "+998956554466",
+        "email": "ali@gmail.com"
+    },
+    {
+        "name": "Ozodbek",
+        "age": 21,
+        "phone": "+998948273335",
+        "email": "ozodbek@gmail.com"
+    }
+]
